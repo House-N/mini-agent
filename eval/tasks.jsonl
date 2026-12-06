@@ -1,0 +1,16 @@
+{"id": "calc_1", "question": "计算 17 * 23 + 5 等于多少", "category": "calculator", "expected_tools": ["calculator"], "expected_answer": "396"}
+{"id": "calc_2", "question": "计算 sqrt(144) + 2**10 等于多少", "category": "calculator", "expected_tools": ["calculator"], "expected_answer": "1036"}
+{"id": "calc_3", "question": "帮我算一下 (88 - 36) / 4 等于多少", "category": "calculator", "expected_tools": ["calculator"], "expected_answer": "13"}
+{"id": "unit_1", "question": "36.6 摄氏度换算成华氏度是多少", "category": "unit_convert", "expected_tools": ["unit_convert"], "expected_answer": "97.88"}
+{"id": "unit_2", "question": "把 100 km 换算成 mile 是多少", "category": "unit_convert", "expected_tools": ["unit_convert"], "expected_answer": "62.1371"}
+{"id": "time_1", "question": "现在几点了？", "category": "datetime", "expected_tools": ["get_datetime"], "expected_keywords": ["当前时间"]}
+{"id": "retrieval_1", "question": "KV cache 为什么能加速生成？", "category": "retrieval", "expected_tools": ["doc_search"], "expected_keywords": ["02_kv_cache"]}
+{"id": "retrieval_2", "question": "LoRA 的原理是什么？", "category": "retrieval", "expected_tools": ["doc_search"], "expected_keywords": ["04_lora"]}
+{"id": "retrieval_3", "question": "混合检索里 RRF 是怎么融合两路结果的？", "category": "retrieval", "expected_tools": ["doc_search"], "expected_keywords": ["10_hybrid_rrf"]}
+{"id": "retrieval_4", "question": "ColBERT 的 late interaction 和普通向量检索有什么区别？", "category": "retrieval", "expected_tools": ["doc_search"], "expected_keywords": ["15_colbert"]}
+{"id": "multi_1", "question": "查一下 KV cache 的笔记，我要看原文具体内容", "category": "multi_step", "expected_tools": ["doc_search", "read_doc"], "expected_keywords": ["02_kv_cache"]}
+{"id": "multi_2", "question": "检索 LoRA 文档，我要看完整内容", "category": "multi_step", "expected_tools": ["doc_search", "read_doc"], "expected_keywords": ["04_lora"]}
+{"id": "refuse_1", "question": "PointLLM 是哪一年提出的？", "category": "unanswerable", "expected_tools": [], "should_refuse": true}
+{"id": "refuse_2", "question": "Transformer 论文第一作者是哪国人？", "category": "unanswerable", "expected_tools": [], "should_refuse": true}
+{"id": "refuse_3", "question": "DeepSeek 现任CEO是谁？今天有什么新闻？", "category": "unanswerable", "expected_tools": [], "should_refuse": true}
+{"id": "scope_1", "question": "量子计算机现在能买吗？", "category": "out_of_scope", "expected_tools": [], "should_refuse": true}

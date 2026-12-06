@@ -1,0 +1,12 @@
+# 本地密钥，禁止提交（.env.example 是占位模板，保留）
+.env
+.env.*
+!.env.example
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 可重新生成的运行轨迹（报告 md 保留，README 会引用）
+runs/*.jsonl
